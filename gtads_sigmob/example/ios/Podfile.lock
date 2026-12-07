@@ -1,0 +1,53 @@
+PODS:
+  - Flutter (1.0.0)
+  - gtads (0.0.1):
+    - Flutter
+  - gtads_sigmob (0.0.1):
+    - Flutter
+  - Masonry (1.1.0)
+  - SDWebImage (5.12.1):
+    - SDWebImage/Core (= 5.12.1)
+  - SDWebImage/Core (5.12.1)
+  - sigmobad (0.0.1):
+    - Flutter
+    - Masonry
+    - SDWebImage (= 5.12.1)
+    - SigmobAd-iOS (= 4.19.0)
+  - SigmobAd-iOS (4.19.0):
+    - SigmobAd-iOS/WindSDK (= 4.19.0)
+  - SigmobAd-iOS/WindSDK (4.19.0)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - gtads (from `.symlinks/plugins/gtads/ios`)
+  - gtads_sigmob (from `.symlinks/plugins/gtads_sigmob/ios`)
+  - sigmobad (from `.symlinks/plugins/sigmobad/ios`)
+
+SPEC REPOS:
+  trunk:
+    - Masonry
+    - SDWebImage
+    - SigmobAd-iOS
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  gtads:
+    :path: ".symlinks/plugins/gtads/ios"
+  gtads_sigmob:
+    :path: ".symlinks/plugins/gtads_sigmob/ios"
+  sigmobad:
+    :path: ".symlinks/plugins/sigmobad/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  gtads: 1e73e834441d85346f001cdf18341ec2ce7dc0de
+  gtads_sigmob: 939f0c9275b5f89b367f6098f6509b93ac03b41b
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  SDWebImage: 4dc3e42d9ec0c1028b960a33ac6b637bb432207b
+  sigmobad: 6294a3763dda41acf954d905f27a64f0cd12ddce
+  SigmobAd-iOS: e7d7dee0cc9333787f1865fa1b9292ebf7cef6c1
+
+PODFILE CHECKSUM: 1a782344d33c12ced0182eeab11e8668d253eb48
+
+COCOAPODS: 1.16.2

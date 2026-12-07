@@ -1,14 +1,3 @@
-buildscript {
-    repositories {
-        google()
-        jcenter()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-    }
-}
-
 allprojects {
     repositories {
         google()
@@ -20,8 +9,17 @@ rootProject.buildDir = '../build'
 subprojects {
     project.buildDir = "${rootProject.buildDir}/${project.name}"
 }
-subprojects {
-    project.evaluationDependsOn(':app')
+subprojects { subproject ->
+    subproject.evaluationDependsOn(':app')
+    subproject.pluginManager.withPlugin('com.android.library') {
+        subproject.androidComponents.finalizeDsl { android ->
+            // Build Flutter plugins against the SDK used by the example app.
+            def appCompileSdk = rootProject.project(':app').android.compileSdk
+            if (android.compileSdk == null || android.compileSdk < appCompileSdk) {
+                android.compileSdk = appCompileSdk
+            }
+        }
+    }
 }
 
 tasks.register("clean", Delete) {
